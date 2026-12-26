@@ -1,0 +1,9 @@
+movie_id,item_similarity,title,genres,release_year
+121,0.1458,Oldboy,Action|Drama|Mystery,2003
+67,0.1242,Get Out,Horror|Mystery|Thriller,2017
+30,0.1198,Coco,Animation|Adventure|Family,2017
+78,0.1178,Casablanca,Drama|Romance|War,1942
+1,0.1155,The Shawshank Redemption,Drama,1994
+125,0.1125,Pan's Labyrinth,Drama|Fantasy|War,2006
+36,0.1125,3 Idiots,Comedy|Drama,2009
+76,0.1012,Vertigo,Mystery|Romance|Thriller,1958

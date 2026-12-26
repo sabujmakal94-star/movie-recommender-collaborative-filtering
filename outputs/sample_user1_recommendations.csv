@@ -1,0 +1,11 @@
+movie_id,predicted_rating,title,genres,release_year
+22,4.592,Schindler's List,Biography|Drama|History,1993
+37,4.534,Dangal,Action|Biography|Drama,2016
+3,4.508,The Dark Knight,Action|Crime|Drama,2008
+139,4.445,Dil Chahta Hai,Comedy|Drama|Romance,2001
+143,4.407,Logan,Action|Drama|Sci-Fi,2017
+77,4.39,12 Angry Men,Crime|Drama,1957
+138,4.365,Swades,Drama,2004
+87,4.283,Taxi Driver,Crime|Drama,1976
+72,4.277,Aliens,Action|Adventure|Sci-Fi,1986
+80,4.274,Good Will Hunting,Drama|Romance,1997

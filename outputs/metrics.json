@@ -1,0 +1,63 @@
+{
+  "n_movies": 150,
+  "n_users": 300,
+  "n_ratings": 14838,
+  "matrix_sparsity_pct": 67.03,
+  "svd_explained_variance": 0.3786,
+  "models": [
+    {
+      "method": "user_cf",
+      "rmse": 0.6119,
+      "mae": 0.4848,
+      "precision_at_10": 0.6254,
+      "recall_at_10": 0.969,
+      "ndcg_at_10": 0.8942,
+      "catalog_coverage": 0.8867
+    },
+    {
+      "method": "item_cf",
+      "rmse": 0.6113,
+      "mae": 0.4839,
+      "precision_at_10": 0.6247,
+      "recall_at_10": 0.9675,
+      "ndcg_at_10": 0.8916,
+      "catalog_coverage": 0.8533
+    },
+    {
+      "method": "svd",
+      "rmse": 0.6538,
+      "mae": 0.5186,
+      "precision_at_10": 0.6129,
+      "recall_at_10": 0.9462,
+      "ndcg_at_10": 0.8633,
+      "catalog_coverage": 0.9733
+    }
+  ],
+  "top_5_for_user_1_svd": [
+    {
+      "title": "Schindler's List",
+      "genres": "Biography|Drama|History",
+      "predicted_rating": 4.592
+    },
+    {
+      "title": "Dangal",
+      "genres": "Action|Biography|Drama",
+      "predicted_rating": 4.534
+    },
+    {
+      "title": "The Dark Knight",
+      "genres": "Action|Crime|Drama",
+      "predicted_rating": 4.508
+    },
+    {
+      "title": "Dil Chahta Hai",
+      "genres": "Comedy|Drama|Romance",
+      "predicted_rating": 4.445
+    },
+    {
+      "title": "Logan",
+      "genres": "Action|Drama|Sci-Fi",
+      "predicted_rating": 4.407
+    }
+  ]
+}

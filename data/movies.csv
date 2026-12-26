@@ -1,0 +1,151 @@
+movie_id,title,genres,release_year
+1,The Shawshank Redemption,Drama,1994
+2,The Godfather,Crime|Drama,1972
+3,The Dark Knight,Action|Crime|Drama,2008
+4,Inception,Action|Sci-Fi|Thriller,2010
+5,Interstellar,Adventure|Drama|Sci-Fi,2014
+6,Pulp Fiction,Crime|Drama,1994
+7,Forrest Gump,Drama|Romance,1994
+8,The Matrix,Action|Sci-Fi,1999
+9,Fight Club,Drama|Thriller,1999
+10,Goodfellas,Biography|Crime|Drama,1990
+11,The Lord of the Rings: The Fellowship of the Ring,Action|Adventure|Fantasy,2001
+12,The Lord of the Rings: The Return of the King,Action|Adventure|Fantasy,2003
+13,Star Wars: Episode V - The Empire Strikes Back,Action|Adventure|Sci-Fi,1980
+14,Parasite,Drama|Thriller,2019
+15,Spirited Away,Animation|Adventure|Family,2001
+16,Whiplash,Drama|Music,2014
+17,The Prestige,Drama|Mystery|Sci-Fi,2006
+18,Gladiator,Action|Adventure|Drama,2000
+19,The Departed,Crime|Drama|Thriller,2006
+20,The Green Mile,Crime|Drama|Fantasy,1999
+21,Saving Private Ryan,Drama|War,1998
+22,Schindler's List,Biography|Drama|History,1993
+23,Se7en,Crime|Drama|Mystery,1995
+24,The Silence of the Lambs,Crime|Drama|Thriller,1991
+25,City of God,Crime|Drama,2002
+26,Life Is Beautiful,Comedy|Drama|Romance,1997
+27,Memento,Mystery|Thriller,2000
+28,WALL-E,Animation|Adventure|Family,2008
+29,Toy Story,Animation|Adventure|Comedy,1995
+30,Coco,Animation|Adventure|Family,2017
+31,Inside Out,Animation|Adventure|Comedy,2015
+32,Up,Animation|Adventure|Comedy,2009
+33,Finding Nemo,Animation|Adventure|Comedy,2003
+34,Spider-Man: Into the Spider-Verse,Animation|Action|Adventure,2018
+35,Your Name,Animation|Drama|Romance,2016
+36,3 Idiots,Comedy|Drama,2009
+37,Dangal,Action|Biography|Drama,2016
+38,Taare Zameen Par,Drama|Family,2007
+39,Avengers: Endgame,Action|Adventure|Sci-Fi,2019
+40,Avengers: Infinity War,Action|Adventure|Sci-Fi,2018
+41,Mad Max: Fury Road,Action|Adventure|Sci-Fi,2015
+42,Blade Runner 2049,Action|Drama|Sci-Fi,2017
+43,Arrival,Drama|Mystery|Sci-Fi,2016
+44,Ex Machina,Drama|Sci-Fi|Thriller,2014
+45,Dune,Action|Adventure|Sci-Fi,2021
+46,Dune: Part Two,Action|Adventure|Sci-Fi,2024
+47,Oppenheimer,Biography|Drama|History,2023
+48,Barbie,Adventure|Comedy|Fantasy,2023
+49,Everything Everywhere All at Once,Action|Adventure|Comedy,2022
+50,Top Gun: Maverick,Action|Drama,2022
+51,The Truman Show,Comedy|Drama,1998
+52,Eternal Sunshine of the Spotless Mind,Drama|Romance|Sci-Fi,2004
+53,Her,Drama|Romance|Sci-Fi,2013
+54,La La Land,Comedy|Drama|Music,2016
+55,Before Sunrise,Drama|Romance,1995
+56,Pride & Prejudice,Drama|Romance,2005
+57,Amelie,Comedy|Romance,2001
+58,The Grand Budapest Hotel,Adventure|Comedy|Crime,2014
+59,Knives Out,Comedy|Crime|Drama,2019
+60,Glass Onion,Comedy|Crime|Mystery,2022
+61,Superbad,Comedy,2007
+62,The Hangover,Comedy,2009
+63,Groundhog Day,Comedy|Drama|Fantasy,1993
+64,Monty Python and the Holy Grail,Adventure|Comedy|Fantasy,1975
+65,The Big Lebowski,Comedy|Crime,1998
+66,In Bruges,Comedy|Crime|Drama,2008
+67,Get Out,Horror|Mystery|Thriller,2017
+68,A Quiet Place,Drama|Horror|Sci-Fi,2018
+69,Hereditary,Drama|Horror|Mystery,2018
+70,The Shining,Drama|Horror,1980
+71,Alien,Horror|Sci-Fi,1979
+72,Aliens,Action|Adventure|Sci-Fi,1986
+73,The Thing,Horror|Mystery|Sci-Fi,1982
+74,Psycho,Horror|Mystery|Thriller,1960
+75,Rear Window,Mystery|Thriller,1954
+76,Vertigo,Mystery|Romance|Thriller,1958
+77,12 Angry Men,Crime|Drama,1957
+78,Casablanca,Drama|Romance|War,1942
+79,Citizen Kane,Drama|Mystery,1941
+80,Good Will Hunting,Drama|Romance,1997
+81,A Beautiful Mind,Biography|Drama,2001
+82,The Social Network,Biography|Drama,2010
+83,Moneyball,Biography|Drama|Sport,2011
+84,Ford v Ferrari,Action|Biography|Drama,2019
+85,Rush,Action|Biography|Drama,2013
+86,Joker,Crime|Drama|Thriller,2019
+87,Taxi Driver,Crime|Drama,1976
+88,No Country for Old Men,Crime|Drama|Thriller,2007
+89,There Will Be Blood,Drama,2007
+90,Zodiac,Crime|Drama|Mystery,2007
+91,Prisoners,Crime|Drama|Mystery,2013
+92,Gone Girl,Drama|Mystery|Thriller,2014
+93,Shutter Island,Mystery|Thriller,2010
+94,The Wolf of Wall Street,Biography|Comedy|Crime,2013
+95,Catch Me If You Can,Biography|Crime|Drama,2002
+96,Heat,Action|Crime|Drama,1995
+97,L.A. Confidential,Crime|Drama|Mystery,1997
+98,Fargo,Crime|Thriller,1996
+99,Jurassic Park,Action|Adventure|Sci-Fi,1993
+100,Back to the Future,Adventure|Comedy|Sci-Fi,1985
+101,Indiana Jones: Raiders of the Lost Ark,Action|Adventure,1981
+102,Terminator 2: Judgment Day,Action|Sci-Fi,1991
+103,Die Hard,Action|Thriller,1988
+104,John Wick,Action|Crime|Thriller,2014
+105,Casino Royale,Action|Adventure|Thriller,2006
+106,Skyfall,Action|Adventure|Thriller,2012
+107,Mission: Impossible - Fallout,Action|Adventure|Thriller,2018
+108,Edge of Tomorrow,Action|Adventure|Sci-Fi,2014
+109,District 9,Action|Sci-Fi|Thriller,2009
+110,Moon,Drama|Mystery|Sci-Fi,2009
+111,The Martian,Adventure|Drama|Sci-Fi,2015
+112,Gravity,Drama|Sci-Fi|Thriller,2013
+113,Ratatouille,Animation|Adventure|Comedy,2007
+114,The Incredibles,Animation|Action|Adventure,2004
+115,"Monsters, Inc.",Animation|Adventure|Comedy,2001
+116,How to Train Your Dragon,Animation|Action|Adventure,2010
+117,Zootopia,Animation|Adventure|Comedy,2016
+118,Puss in Boots: The Last Wish,Animation|Adventure|Comedy,2022
+119,Studio Ghibli: Princess Mononoke,Animation|Action|Adventure,1997
+120,Grave of the Fireflies,Animation|Drama|War,1988
+121,Oldboy,Action|Drama|Mystery,2003
+122,Memories of Murder,Crime|Drama|Mystery,2003
+123,In the Mood for Love,Drama|Romance,2000
+124,Cinema Paradiso,Drama|Romance,1988
+125,Pan's Labyrinth,Drama|Fantasy|War,2006
+126,Roma,Drama,2018
+127,Moonlight,Drama,2016
+128,Manchester by the Sea,Drama,2016
+129,Past Lives,Drama|Romance,2023
+130,Aftersun,Drama,2022
+131,The Banshees of Inisherin,Comedy|Drama,2022
+132,Tar,Drama|Music,2022
+133,Tumbbad,Drama|Fantasy|Horror,2018
+134,Andhadhun,Crime|Mystery|Thriller,2018
+135,Gangs of Wasseypur,Action|Comedy|Crime,2012
+136,Drishyam,Crime|Drama|Mystery,2015
+137,Lagaan,Drama|Musical|Sport,2001
+138,Swades,Drama,2004
+139,Dil Chahta Hai,Comedy|Drama|Romance,2001
+140,Zindagi Na Milegi Dobara,Comedy|Drama,2011
+141,Spider-Man: Across the Spider-Verse,Animation|Action|Adventure,2023
+142,The Batman,Action|Crime|Drama,2022
+143,Logan,Action|Drama|Sci-Fi,2017
+144,Deadpool,Action|Comedy,2016
+145,Guardians of the Galaxy,Action|Adventure|Comedy,2014
+146,Iron Man,Action|Adventure|Sci-Fi,2008
+147,Harry Potter and the Prisoner of Azkaban,Adventure|Family|Fantasy,2004
+148,The Lion King,Animation|Adventure|Drama,1994
+149,Aladdin,Animation|Adventure|Comedy,1992
+150,Beauty and the Beast,Animation|Family|Fantasy,1991
